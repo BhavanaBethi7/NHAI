@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Datalake Secure Face Auth",
+    "slug": "datalake-secure-face-auth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "android": {
+      "package": "com.nhaihackathon.securefaceauth"
+    },
+    "ios": {
+      "bundleIdentifier": "com.nhaihackathon.securefaceauth"
+    }
+  }
+}
